@@ -1,0 +1,60 @@
+{
+  "domainStrategy": "IPIfNonMatch",
+  "rules": [
+    {
+      "type": "field",
+      "outboundTag": "direct",
+      "ip": [
+        "geoip:private",
+        "10.0.0.0/8",
+        "172.16.0.0/12",
+        "192.168.0.0/16",
+        "127.0.0.0/8"
+      ]
+    },
+    {
+      "type": "field",
+      "outboundTag": "direct",
+      "domain": [
+        "geosite:private",
+        "geosite:category-ru",
+        "domain:ru",
+        "domain:su",
+        "domain:xn--p1ai",
+        "domain:gosuslugi.ru",
+        "domain:sberbank.ru",
+        "domain:tbank.ru",
+        "domain:tinkoff.ru",
+        "domain:alfabank.ru",
+        "domain:vtb.ru",
+        "domain:ozon.ru",
+        "domain:wildberries.ru",
+        "domain:wb.ru",
+        "domain:yandex.ru",
+        "domain:ya.ru",
+        "domain:kinopoisk.ru",
+        "domain:avito.ru",
+        "domain:vk.com",
+        "domain:vk.ru",
+        "domain:mail.ru",
+        "domain:nalog.gov.ru",
+        "domain:mos.ru",
+        "domain:rzd.ru",
+        "domain:pochta.ru",
+        "domain:cdek.ru"
+      ]
+    },
+    {
+      "type": "field",
+      "outboundTag": "direct",
+      "ip": [
+        "geoip:ru"
+      ]
+    },
+    {
+      "type": "field",
+      "network": "tcp,udp",
+      "outboundTag": "proxy"
+    }
+  ]
+}

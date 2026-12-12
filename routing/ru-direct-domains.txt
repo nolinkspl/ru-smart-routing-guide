@@ -1,0 +1,77 @@
+# Базовый список доменов РФ для прямого маршрута (direct / split tunneling)
+# Обновлено: Декабрь 2026
+
+# Национальные зоны
+.ru
+.su
+.рф
+
+# Государственные сервисы
+gosuslugi.ru
+esia.gosuslugi.ru
+nalog.gov.ru
+mos.ru
+pochta.ru
+rzd.ru
+gov.ru
+
+# Банки и платежи
+sberbank.ru
+online.sberbank.ru
+tbank.ru
+tinkoff.ru
+alfabank.ru
+vtb.ru
+gazprombank.ru
+raiffeisen.ru
+psbank.ru
+sovcombank.ru
+nspk.ru
+mirconnect.ru
+yookassa.ru
+yoomoney.ru
+
+# Маркетплейсы, доставка, классифайды
+ozon.ru
+ozone.ru
+wildberries.ru
+wb.ru
+market.yandex.ru
+avito.ru
+cdek.ru
+boxberry.ru
+megamarket.ru
+dns-shop.ru
+mvideo.ru
+citilink.ru
+lamoda.ru
+
+# Повседневные сервисы и медиа
+yandex.ru
+ya.ru
+yandex.net
+kinopoisk.ru
+2gis.ru
+vk.com
+vk.ru
+vkvideo.ru
+rutube.ru
+mail.ru
+ok.ru
+dzen.ru
+habr.com
+vc.ru
+hh.ru
+auto.ru
+cian.ru
+kp.ru
+rbc.ru
+
+# Операторы связи
+mts.ru
+megafon.ru
+beeline.ru
+t2.ru
+tele2.ru
+rostelecom.ru
+yota.ru
