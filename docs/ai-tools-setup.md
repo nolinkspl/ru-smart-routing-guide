@@ -14,7 +14,7 @@
 ## Готовый вариант без своего сервера
 
 В Upstream умная маршрутизация и резервные маршруты уже настроены в профиле:
-- Вход с сайта без Telegram (7 дней теста без карты): https://upstreamnvm.ru/lk
-- Telegram-бот: https://t.me/upstream_vpn_bot (`@upstream_vpn_bot`)
+- Вход с сайта без Telegram (7 дней теста без карты): https://upstreamnvm.ru/lk?src=gh_hub
+- Telegram-бот: https://t.me/upstream_vpn_bot?start=src_gh_hub (`@upstream_vpn_bot`)
 - Trade-in до 60 дней бесплатно: если уже оплачен другой сервис, который рвет сессии в Cursor/Claude или мешает банкам, вставьте ссылку на текущую подписку в форму переноса в разделе «Поддержка» в ЛК.
 - Актуальные ссылки: [`../MIRRORS.md`](../MIRRORS.md).

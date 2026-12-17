@@ -4,9 +4,9 @@
 
 | Назначение | Адрес | Примечание |
 | :--- | :--- | :--- |
-| Личный кабинет (сайт) | https://upstreamnvm.ru/lk | Работает напрямую из РФ, Telegram не нужен |
-| Telegram-бот | https://t.me/upstream_vpn_bot | Быстрый вход, триал, продление и уведомления (`@upstream_vpn_bot`) |
-| Главная страница | https://upstreamnvm.ru/ | Описание возможностей и поддерживаемых платформ |
+| Личный кабинет (сайт) | https://upstreamnvm.ru/lk?src=gh_hub | Работает напрямую из РФ, Telegram не нужен |
+| Telegram-бот | https://t.me/upstream_vpn_bot?start=src_gh_hub | Быстрый вход, триал, продление и уведомления (`@upstream_vpn_bot`) |
+| Главная страница | https://upstreamnvm.ru/?src=gh_hub | Описание возможностей и поддерживаемых платформ |
 
 ## Как не потерять доступ при смене домена
 
