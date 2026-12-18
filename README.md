@@ -35,6 +35,9 @@
 Короткие шпаргалки (Gist):
 - [Настройка Happ и v2rayTun в РФ 2026 (банки напрямую + мобильный интернет)](https://gist.github.com/nolinkspl/2b126d4b6d28fe0a4e3d71f120c234ae)
 - [Рабочий доступ к ChatGPT, Claude, Cursor и Figma из РФ 2026](https://gist.github.com/nolinkspl/e4f8e1fdeaab7e7b82e2aafb6446b880)
+- [Почему VLESS работает по Wi-Fi, но не работает на МТС / МегаФоне / Билайне / Tele2](https://gist.github.com/nolinkspl/397fcda65a8e126bfc4106affa070424)
+- [Настройка Happ и v2rayTun на Apple TV и Android TV (YouTube 4K без поломки Кинопоиска / Okko)](https://gist.github.com/nolinkspl/2cc13812e0c302b76e61c1a8cfc210b3)
+- [Cursor, Claude Code, Codex и ChatGPT в РФ 2026: TUN-режим и удаленный DNS для IDE и терминала](https://gist.github.com/nolinkspl/6fa7cff99a5df487dac0670b04c7e4e5)
 
 ## Готовый профиль Upstream
 
